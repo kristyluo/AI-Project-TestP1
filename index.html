@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ChainSmith — Testing Framework for Cosmos EVM chains. Ship upgrades with confidence, not hope." />
+  <title>ChainSmith | Protocol-Level Verification for Blockchain Releases</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="ChainSmith home">
+        <img src="assets/logo.svg" alt="" class="logo-mark" width="44" height="44" />
+        <span class="logo-name">ChainSmith</span>
+      </a>
+      <nav class="nav" id="main-nav" aria-label="Main">
+        <a href="#problem">Problem</a>
+        <a href="#product">Product</a>
+        <a href="#verification">Verification</a>
+        <a href="#value">Value</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#adopt">Adopt</a>
+      </nav>
+      <div class="header-actions">
+        <a href="https://github.com" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">
+          <span class="sr-only">Menu</span>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Module 1: Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>
+            <span class="h1-line">Testing Framework for</span>
+            <span class="h1-line"><em>Cosmos EVM chains</em></span>
+          </h1>
+          <p class="lead">
+            ChainSmith is an open-source verification framework for EVM &amp; Cosmos chains,
+            built to prove protocol correctness under failures, load, and continuous change.
+          </p>
+          <div class="hero-cta">
+            <a href="https://github.com" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a href="#cta" class="btn btn-ghost">Talk to an Engineer</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame frame-hero">
+            <img
+              src="assets/hero-diagram.svg"
+              alt="ChainSmith verification layer connecting to Application, Execution, Consensus, and Infrastructure stack"
+              class="hero-diagram-img"
+              width="560"
+              height="360"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Trusted by leading protocols">
+      <div class="container marquee-inner">
+        <p class="marquee-credit">Built by 57Blocks, the engineering team behind 50+ DeFi protocols.</p>
+        <div class="marquee-logos">
+          <img src="assets/logos/stellar.png" alt="Stellar" class="marquee-logo" height="26" />
+          <img src="assets/logos/lifi.png" alt="LI.FI" class="marquee-logo" height="26" />
+          <img src="assets/logos/huma.png" alt="Huma" class="marquee-logo" height="26" />
+          <img src="assets/logos/rain.png" alt="Rain" class="marquee-logo marquee-logo--rain" height="22" />
+          <img src="assets/logos/capstack.png" alt="CapStack" class="marquee-logo" height="26" />
+          <img src="assets/logos/story.png" alt="STORY" class="marquee-logo marquee-logo--story" height="23" />
+          <img src="assets/logos/cobo.png" alt="Cobo" class="marquee-logo" height="26" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 2: The Problem -->
+    <section class="problem" id="problem">
+      <div class="container problem-grid">
+        <header class="section-head section-head--left">
+          <h2>Why protocol releases are still risky</h2>
+          <p class="section-desc">The pain points every protocol team recognizes — before verification becomes a release gate.</p>
+        </header>
+        <ul class="problem-list">
+          <li>
+            <span class="problem-num">I</span>
+            <p>Consensus &amp; infra behavior is hard to test properly</p>
+          </li>
+          <li>
+            <span class="problem-num">II</span>
+            <p>Every chain reinvents testing from scratch</p>
+          </li>
+          <li>
+            <span class="problem-num">III</span>
+            <p>Manual testing doesn't scale to failure injection or regression</p>
+          </li>
+          <li>
+            <span class="problem-num">IV</span>
+            <p>CI/CD for protocol behavior is often missing or brittle</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Module 3: What ChainSmith Is -->
+    <section class="product" id="product">
+      <div class="container craft-grid">
+        <div class="craft-copy">
+          <h2>A protocol-level verification framework</h2>
+          <p class="product-core">
+            ChainSmith lets teams encode <strong>replayable scenarios</strong> and validate
+            real chain behavior — not just happy paths.
+          </p>
+          <ul class="craft-list">
+            <li>
+              <span class="craft-icon" aria-hidden="true">◆</span>
+              <div>
+                <strong>Full-stack verification</strong>
+                <p>Consensus, RPC, performance &amp; fault-tolerance verification</p>
+              </div>
+            </li>
+            <li>
+              <span class="craft-icon" aria-hidden="true">◆</span>
+              <div>
+                <strong>Production-like networks</strong>
+                <p>Local networks that mirror production, CI-ready execution</p>
+              </div>
+            </li>
+            <li>
+              <span class="craft-icon" aria-hidden="true">◆</span>
+              <div>
+                <strong>Built for drift</strong>
+                <p>Long-running systems that can drift into irreversible failure states</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="craft-visual">
+          <div class="frame frame-craft quote-panel">
+            <p class="quote-panel-label">Core question</p>
+            <blockquote>
+              <p>Does the system remain on the correct trajectory — under continuous change?</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 4: Verification ≠ feature testing -->
+    <section class="verification" id="verification">
+      <div class="container verification-inner">
+        <p class="eyebrow eyebrow--center">Differentiator</p>
+        <h2>Verification ≠ feature testing</h2>
+        <div class="verification-copy">
+          <p class="verification-lead">Verification asks a harder question:</p>
+          <p class="verification-statement">
+            Under continuous state evolution, failure injection, and external pressure —
+            does the system remain on the correct trajectory?
+          </p>
+          <p class="verification-foot">
+            This is about <strong>system behavior correctness</strong>, not just test coverage.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 5: What You Get -->
+    <section class="value-section" id="value">
+      <div class="container">
+        <header class="section-head section-head--single">
+          <h2>What teams use ChainSmith for</h2>
+        </header>
+
+        <div class="value-stats" aria-label="Key outcomes">
+          <div class="value-stat">
+            <span class="value-stat-num">95%+</span>
+            <span class="value-stat-label">Critical bugs caught pre-release</span>
+          </div>
+          <div class="value-stat">
+            <span class="value-stat-num">10x</span>
+            <span class="value-stat-label">Faster verification cycles</span>
+          </div>
+          <div class="value-stat">
+            <span class="value-stat-num">100%</span>
+            <span class="value-stat-label">Incident replay coverage</span>
+          </div>
+        </div>
+
+        <div class="value-features">
+          <article class="value-feature">
+            <div class="value-feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 L4 7 v5c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V7l-8-4z"/>
+              </svg>
+            </div>
+            <div class="value-feature-copy">
+              <h3>Time-to-value</h3>
+              <p>Start validating consensus behavior and failure scenarios immediately instead of spending months building a framework.</p>
+            </div>
+          </article>
+          <article class="value-feature">
+            <div class="value-feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 1 7-7l1 1"/><path d="M14 11a5 5 0 0 1-7 7l-1-1"/><path d="M8 16l-2 2"/><path d="M16 8l2-2"/>
+              </svg>
+            </div>
+            <div class="value-feature-copy">
+              <h3>Reusable across chains</h3>
+              <p>The same suites can be reused across ecosystems via configuration (RPCs, nodes, topology).</p>
+            </div>
+          </article>
+          <article class="value-feature">
+            <div class="value-feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 L20 7 v10 L12 22 4 17 V7z"/><path d="M12 2 v20"/><path d="M4 7 l8 5 8-5"/>
+              </svg>
+            </div>
+            <div class="value-feature-copy">
+              <h3>Production-like testing</h3>
+              <p>Local dockerized networks make it practical to test upgrades, devnets, and regression realistically.</p>
+            </div>
+          </article>
+          <article class="value-feature">
+            <div class="value-feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/>
+              </svg>
+            </div>
+            <div class="value-feature-copy">
+              <h3>CI-ready regression gates</h3>
+              <p>Designed for automation and continuous delivery — not “pre-release hope.”</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 6: Workflow -->
+    <section class="workflow" id="workflow">
+      <div class="container">
+        <header class="section-head">
+          <h2>How it fits into your workflow</h2>
+        </header>
+        <ol class="workflow-steps">
+          <li>
+            <span class="step-num">1</span>
+            <p class="step-text"><strong>Configure</strong> your chain environment (nodes/topology/RPC endpoints)</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <p class="step-text"><strong>Run verification suites</strong> (consensus, RPC, performance, economics)</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <p class="step-text"><strong>Encode scenarios</strong> you care about as replayable tests</p>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <p class="step-text"><strong>Automate in CI/CD</strong> using CLI + GitHub Actions compatibility</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Module 7: OSS + Services -->
+    <section class="adopt" id="adopt">
+      <div class="container">
+        <header class="section-head">
+          <h2>Two ways teams adopt ChainSmith</h2>
+        </header>
+        <div class="adopt-grid">
+          <article class="adopt-card">
+            <p class="adopt-label">Track A</p>
+            <h3>ChainSmith OSS</h3>
+            <ul>
+              <li>Open-source framework</li>
+              <li>Self-serve, configurable, CI-ready</li>
+              <li>Ideal for protocol teams building internal verification</li>
+            </ul>
+            <a href="https://github.com" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          </article>
+          <article class="adopt-card">
+            <p class="adopt-label">Track B</p>
+            <h3>Verification Services</h3>
+            <ul>
+              <li>Define invariants &amp; high-risk scenarios</li>
+              <li>Install trusted release safety gates</li>
+              <li>Turn results into org-level go/no-go signals</li>
+            </ul>
+            <a href="#cta" class="btn btn-primary">Talk to an Engineer</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 8: Who It's For -->
+    <section class="audience">
+      <div class="container audience-inner">
+        <header class="section-head section-head--left">
+          <h2>Who it's for</h2>
+        </header>
+        <ul class="audience-list">
+          <li>L1 / L2 protocol teams <span class="audience-tag">EVM &amp; Cosmos SDK</span></li>
+          <li>Appchains, rollups, infra teams</li>
+          <li>Engineers responsible for releases, reliability, and correctness</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Module 9: Final CTA -->
+    <section class="cta-band final-cta" id="cta">
+      <div class="container cta-inner cta-inner--center">
+        <div class="cta-copy">
+          <h2>Build confidence into every release</h2>
+        </div>
+        <div class="cta-actions">
+          <a href="https://github.com" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          <a href="#cta" class="btn btn-ghost btn-ghost--light">Book a Verification Assessment</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 ChainSmith. Open-source protocol verification.</p>
+      <p class="footer-note">Landing content from ChainSmith 信息架构 · Vintage UI inspired by Dribbble kitchen equipment design.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -88,25 +88,25 @@
     <section class="problem" id="problem">
       <div class="container problem-grid">
         <header class="section-head section-head--left">
-          <h2>Why protocol releases are still risky</h2>
-          <p class="section-desc">The pain points every protocol team recognizes — before verification becomes a release gate.</p>
+          <h2>Protocol-level verification for EVM &amp; Cosmos chains</h2>
+          <p class="section-desc">ChainSmith is an <strong>automated blockchain testing framework</strong> for protocol teams building on <strong>EVM and Cosmos</strong>. It provides <strong>production-grade suites</strong> and a structure for encoding <strong>replayable scenarios</strong> that validate real chain behavior, not just happy paths.</p>
         </header>
         <ul class="problem-list">
           <li>
             <span class="problem-num">I</span>
-            <p>Consensus &amp; infra behavior is hard to test properly</p>
+            <p><strong>Comprehensive verification</strong><br>Consensus, RPC, performance &amp; fault-tolerance validation, extensible test coverage</p>
           </li>
           <li>
             <span class="problem-num">II</span>
-            <p>Every chain reinvents testing from scratch</p>
+            <p><strong>Reusable across cosmos-based chains</strong><br>Same suites, different configs (RPCs, nodes, topology)</p>
           </li>
           <li>
             <span class="problem-num">III</span>
-            <p>Manual testing doesn't scale to failure injection or regression</p>
+            <p><strong>Production-like testing</strong><br>Dockerized localnet setup that mirrors production, CI-ready execution</p>
           </li>
           <li>
             <span class="problem-num">IV</span>
-            <p>CI/CD for protocol behavior is often missing or brittle</p>
+            <p><strong>Long-running systems</strong><br>Designed for systems that can drift into irreversible failure states</p>
           </li>
         </ul>
       </div>
@@ -248,25 +248,33 @@
     <!-- Module 6: Workflow -->
     <section class="workflow" id="workflow">
       <div class="container">
-        <header class="section-head">
+        <header class="section-head section-head--single">
           <h2>How it fits into your workflow</h2>
         </header>
         <ol class="workflow-steps">
-          <li>
-            <span class="step-num">1</span>
-            <p class="step-text"><strong>Configure</strong> your chain environment (nodes/topology/RPC endpoints)</p>
+          <li class="value-feature">
+            <span class="step-num value-feature-icon" aria-hidden="true">1</span>
+            <div class="value-feature-copy">
+              <p><strong>Configure</strong> your chain environment (nodes/topology/RPC endpoints)</p>
+            </div>
           </li>
-          <li>
-            <span class="step-num">2</span>
-            <p class="step-text"><strong>Run verification suites</strong> (consensus, RPC, performance, economics)</p>
+          <li class="value-feature">
+            <span class="step-num value-feature-icon" aria-hidden="true">2</span>
+            <div class="value-feature-copy">
+              <p><strong>Run verification suites</strong> (consensus, RPC, performance, economics)</p>
+            </div>
           </li>
-          <li>
-            <span class="step-num">3</span>
-            <p class="step-text"><strong>Encode scenarios</strong> you care about as replayable tests</p>
+          <li class="value-feature">
+            <span class="step-num value-feature-icon" aria-hidden="true">3</span>
+            <div class="value-feature-copy">
+              <p><strong>Encode scenarios</strong> you care about as replayable tests</p>
+            </div>
           </li>
-          <li>
-            <span class="step-num">4</span>
-            <p class="step-text"><strong>Automate in CI/CD</strong> using CLI + GitHub Actions compatibility</p>
+          <li class="value-feature">
+            <span class="step-num value-feature-icon" aria-hidden="true">4</span>
+            <div class="value-feature-copy">
+              <p><strong>Automate in CI/CD</strong> using CLI + GitHub Actions compatibility</p>
+            </div>
           </li>
         </ol>
       </div>

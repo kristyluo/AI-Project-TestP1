@@ -1267,6 +1267,54 @@ p {
   background: var(--cream);
 }
 
+.value-section .section-head,
+.value-section .value-stat,
+.value-section .value-feature {
+  opacity: 0;
+}
+
+.value-section.is-visible .section-head {
+  animation: hero-fade-in 0.75s var(--ease) 0s forwards;
+}
+
+.value-section.is-visible .value-stat:nth-child(1) {
+  animation: hero-fade-in 0.75s var(--ease) 0.2s forwards;
+}
+
+.value-section.is-visible .value-stat:nth-child(2) {
+  animation: hero-fade-in 0.75s var(--ease) 0.4s forwards;
+}
+
+.value-section.is-visible .value-stat:nth-child(3) {
+  animation: hero-fade-in 0.75s var(--ease) 0.6s forwards;
+}
+
+.value-section.is-visible .value-feature:nth-child(1) {
+  animation: hero-fade-in 0.75s var(--ease) 0.85s forwards;
+}
+
+.value-section.is-visible .value-feature:nth-child(2) {
+  animation: hero-fade-in 0.75s var(--ease) 1.05s forwards;
+}
+
+.value-section.is-visible .value-feature:nth-child(3) {
+  animation: hero-fade-in 0.75s var(--ease) 1.25s forwards;
+}
+
+.value-section.is-visible .value-feature:nth-child(4) {
+  animation: hero-fade-in 0.75s var(--ease) 1.45s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .value-section .section-head,
+  .value-section .value-stat,
+  .value-section .value-feature {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+}
+
 .value-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1356,48 +1404,47 @@ p {
 
 .workflow {
   padding: 5rem 0;
-  background:
-    radial-gradient(ellipse 60% 40% at 80% 0%, rgba(45, 74, 62, 0.1), transparent),
-    var(--paper);
+  background: var(--cream);
 }
 
 .workflow-steps {
   list-style: none;
   padding: 0;
-  margin: 0;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
-  counter-reset: none;
+  margin: 0 auto;
+  max-width: 40rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: stretch;
 }
 
-.workflow-steps li {
-  padding: 1.75rem;
-  background: var(--cream);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+.workflow-steps .value-feature {
+  padding: 0.85rem 1.15rem;
+  align-items: center;
+  gap: 1rem;
 }
 
-.step-num {
-  display: block;
+.workflow-steps .value-feature-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
   font-family: var(--font-display);
-  font-size: 2rem;
+  font-size: 1.65rem;
   font-weight: 700;
   color: var(--burgundy);
-  line-height: 1;
-  margin-bottom: 0.75rem;
 }
 
-.step-text {
-  font-size: 1.05rem;
-  line-height: 1.45;
-  color: var(--ink-muted);
+.workflow-steps .value-feature-copy p {
   margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
 }
 
-.step-text strong {
-  color: var(--ink);
+.workflow-steps .value-feature-copy p strong {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
   font-weight: 600;
+  color: var(--ink);
 }
 
 .adopt {
@@ -1543,10 +1590,6 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .workflow-steps {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .adopt-grid {
     grid-template-columns: 1fr;
   }
@@ -1554,9 +1597,12 @@ p {
 
 @media (max-width: 720px) {
   .workflow-steps {
-    grid-template-columns: 1fr;
+    max-width: none;
   }
 
+  .workflow-steps .value-feature {
+    padding: 0.8rem 1rem;
+  }
 }
 
 /* Mobile nav */

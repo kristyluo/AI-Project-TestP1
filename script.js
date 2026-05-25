@@ -34,6 +34,24 @@
     { passive: true }
   );
 
+  const valueSection = document.getElementById("value");
+  if (valueSection && "IntersectionObserver" in window) {
+    const valueObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            valueSection.classList.add("is-visible");
+            valueObserver.disconnect();
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+    );
+    valueObserver.observe(valueSection);
+  } else if (valueSection) {
+    valueSection.classList.add("is-visible");
+  }
+
   document.querySelectorAll('form[action="#"]').forEach((form) => {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
